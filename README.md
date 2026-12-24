@@ -17,6 +17,10 @@
 
 Bacharel em Sistemas de Informação (Estácio) · Formação em IA (Alura) · Linux (FIAP) · Cibersegurança e LGPD
 
+### Linguagens
+
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=rtec1984&layout=compact&theme=tokyonight&hide_border=true)
+
 ### Contato
 
 🌐 [desenvolvedores.dev.br](https://desenvolvedores.dev.br) · 💼 [LinkedIn](https://www.linkedin.com/in/joel-zafanela/) · ✉️ contato@desenvolvedores.dev.br
