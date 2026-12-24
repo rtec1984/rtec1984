@@ -1,27 +1,22 @@
-## Welcome to Joel's profile!
+# Joel Rocha Zafanela
 
-### 👋 Hey there! I'm Joel Rocha Barbosa, a Brazilian **Software Developer** and **Systems Analyst**! 💻🇧🇷
+**Systems Analyst & PHP/Laravel Developer** · Santo André, SP, Brasil
 
-With a strong passion for building solutions that make a difference, I specialize in developing web applications and analyzing systems to deliver optimized and scalable results. I enjoy working across different technologies and always look forward to learning something new every day.
+10+ anos construindo sistemas de gestão, sites, lojas virtuais e soluções EAD para empresas — hoje à frente da **[DEV – Desenvolvedores](https://desenvolvedores.dev.br)**, onde transformo processos manuais em sistemas que funcionam sozinhos: reservas com contrato digital e auditoria, ordens de serviço com PDF e e-mail, gestão condominial com alertas de vencimento.
 
----
+### O que eu faço
 
-<div>
-  <a href="https://github.com/rtec1984">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=rtec1984&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rtec1984&layout=compact&langs_count=7&theme=tokyonight"/>
-  </a>
-</div>
+- **Sistemas web** em PHP/Laravel e MySQL — regras de negócio complexas, auditoria legível, LGPD
+- **Sites e lojas** WordPress/WooCommerce com manutenção contínua
+- **EAD/Moodle** para escolas e cursos
+- **Infraestrutura e segurança** — Linux, servidores, cibersegurança
+- **Automação com IA** aplicada a atendimento, conteúdo e operação
+- **SAP ABAP** — experiência em Melitta, BrasilAgro e Modine
 
----
+### Formação
 
-### 💡 Tech Stack & Tools
+Bacharel em Sistemas de Informação (Estácio) · Formação em IA (Alura) · Linux (FIAP) · Cibersegurança e LGPD
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Joel-Js" height="25" width="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Joel-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Joel-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Joel-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="Joel-PHP" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg">
-  <img align="center" alt="Joel-SAP" height="20" width="30" src="https://upload.wikimedia.org/wikipedia/commons/5/59/SAP_2011_logo.svg">
-</div>
+### Contato
+
+🌐 [desenvolvedores.dev.br](https://desenvolvedores.dev.br) · 💼 [LinkedIn](https://www.linkedin.com/in/joel-zafanela/) · ✉️ contato@desenvolvedores.dev.br
